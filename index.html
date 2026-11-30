@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#241c20">
+<title>فرزانه | از طرف پسر بزرگ شما</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2b2025;--rose:#c58d91;--cream:#fff8f1;--gold:#d8b77c;--muted:#806d70}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:"Vazirmatn",Tahoma,sans-serif;overflow-x:hidden}
+button{font:inherit}.intro{position:fixed;inset:0;z-index:10;display:grid;place-items:center;text-align:center;padding:24px;background:radial-gradient(circle at 20% 20%,#74545c 0,transparent 36%),radial-gradient(circle at 80% 75%,#9c6c70 0,transparent 34%),linear-gradient(145deg,#21191e,#38252d);color:#fff;transition:opacity .9s,visibility .9s}
+.intro:before,.intro:after{content:"✦";position:absolute;color:#e8c99a;font-size:26px;opacity:.65}.intro:before{top:12%;right:15%}.intro:after{bottom:15%;left:13%}.intro.hide{opacity:0;visibility:hidden}
+.intro-inner{max-width:620px;animation:rise 1.2s both}.intro-kicker{color:#e8c99a;letter-spacing:2px;font-size:13px}.intro h1{font-size:clamp(62px,13vw,112px);font-weight:500;line-height:1.2;margin:16px 0;color:#f5ded7}.intro p{line-height:2;color:#eadadd}.enter{margin-top:24px;border:1px solid #e8c99a;color:#fff;background:#ffffff12;padding:13px 30px;border-radius:40px;cursor:pointer;transition:.3s}.enter:hover{background:#e8c99a;color:#2b2025;transform:translateY(-3px)}.intro small{display:block;margin-top:24px;color:#cbb6b8}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;color:#fff;position:relative;padding:50px 20px;background:linear-gradient(180deg,#1b14184d,#1b1418a8),url("images/mom2.jpg") center 35%/cover no-repeat;background-color:#49343b}
+.hero:after{content:"";position:absolute;inset:0;background:linear-gradient(0deg,#21191e80,transparent 65%)}.hero-content{position:relative;z-index:1;max-width:800px}.tag{color:#f1d8ce;font-size:13px;letter-spacing:1px}.hero h2{font-size:clamp(56px,13vw,125px);font-weight:700;line-height:1.2;margin:12px 0;color:#fff2e9;text-shadow:0 6px 35px #0006}.hero h3{font-size:clamp(22px,4vw,36px);font-weight:400;margin:0}.hero .sub{margin-top:28px;color:#f6e8e4;font-size:17px}.down{display:inline-block;margin-top:44px;color:#fff;text-decoration:none;border-bottom:1px solid #e8c99a;padding:8px 4px}
+section{padding:100px 22px}.wrap{max-width:940px;margin:auto}.center{text-align:center}.eyebrow{font-size:12px;letter-spacing:2px;color:#a8797d}.section-title{font-size:clamp(30px,5vw,48px);font-weight:600;margin:12px 0 42px}.letter-area{background:#fffaf6}.letter{max-width:760px;margin:auto;background:#fff;padding:clamp(25px,6vw,58px);border:1px solid #eadbd2;box-shadow:0 25px 70px #59404812;position:relative;line-height:2.5;font-size:16px}.letter:before{content:"❝";position:absolute;top:3px;left:22px;font-size:54px;color:#e4c9c4}.letter p{margin:0 0 18px}.letter .sign{color:#a76f77;font-weight:700;margin-top:28px}
+.promise{background:linear-gradient(135deg,#3b2931,#79515a);color:#fff;text-align:center;position:relative;overflow:hidden}.promise:before{content:"✧";position:absolute;top:20px;right:9%;font-size:90px;color:#ffffff12}.promise .eyebrow{color:#e7c5bd}.promise h2{font-size:clamp(34px,7vw,68px);line-height:1.9;margin:22px auto;max-width:800px;font-weight:600}.promise p{max-width:650px;margin:auto;line-height:2.3;color:#f0dfe0}.heart{font-size:42px;color:#e9b9b8;margin-top:28px;animation:pulse 1.8s infinite}
+.gallery{background:#f8eee8}.photos{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.photo{margin:0;background:#fff;padding:9px 9px 18px;box-shadow:0 12px 35px #39252a17;transform:rotate(var(--r));transition:transform .35s}.photo:hover{transform:translateY(-8px) rotate(0)}.photo img{width:100%;height:330px;object-fit:cover;display:block}.photo figcaption{text-align:center;padding-top:12px;color:#806d70;font-size:13px}
+.last{background:radial-gradient(circle at 15% 15%,#f0d9d3,transparent 35%),linear-gradient(135deg,#fff8f1,#f5e6df);text-align:center}.last .name{font-size:clamp(44px,9vw,86px);color:#a76f77;margin:18px 0}.last h2{font-size:clamp(25px,5vw,42px);line-height:1.9;font-weight:500}.last p{line-height:2.4;color:#705d61}.last .closing{font-size:19px;color:#a76f77;font-weight:600;margin-top:28px}
+footer{text-align:center;background:#241c20;color:#cdb9b8;padding:22px;font-size:12px}.music{position:fixed;left:20px;bottom:20px;z-index:5;width:52px;height:52px;border:1px solid #ffffff50;border-radius:50%;background:#3b2931;color:#fff;font-size:23px;box-shadow:0 6px 22px #0003;cursor:pointer;display:none}.music.on{display:block}.music.playing{animation:pulse 2s infinite}
+.petal{position:fixed;top:-30px;z-index:4;pointer-events:none;color:#d9a6a6;opacity:.65;animation:fall linear forwards}
+@keyframes rise{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}@keyframes pulse{50%{transform:scale(1.13)}}@keyframes fall{to{transform:translate3d(60px,110vh,0) rotate(360deg);opacity:0}}
+@media(max-width:700px){section{padding:75px 18px}.photos{grid-template-columns:1fr;max-width:440px;margin:auto}.photo img{height:auto;max-height:520px;object-fit:cover}.photo:nth-child(2){--r:1deg}.photo:nth-child(3){--r:-1deg}.hero{background-position:center 25%}.letter{font-size:15px}}
+@media(prefers-reduced-motion:reduce){*,*:before,*:after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<audio id="song" loop preload="auto"><source src="song.mp3" type="audio/mpeg"></audio>
+<div class="intro" id="intro">
+  <div class="intro-inner">
+    <div class="intro-kicker">یک هدیه کوچک، برای یک عشق بزرگ</div>
+    <h1>فرزانه</h1>
+    <p>برای زنی که در تمام روزهای سخت،<br>پناه و تکیه‌گاه ما بود...</p>
+    <button class="enter" id="enter">ورود به دنیای مامان ♡</button>
+    <small>با تمام عشق، از طرف پسر بزرگ شما</small>
+  </div>
+</div>
+<main>
+<header class="hero">
+  <div class="hero-content">
+    <div class="tag">به افتخار مهربان‌ترین تکیه‌گاه زندگی‌مان</div>
+    <h2>فرزانه</h2>
+    <h3>تو تمام دنیای مایی</h3>
+    <p class="sub">بعضی آدم‌ها فقط مادر نیستند؛ تمامِ خانه‌اند</p>
+    <a class="down" href="#letter">قصه‌ای از عشق ما ↓</a>
+  </div>
+</header>
+<section class="letter-area" id="letter">
+  <div class="wrap center">
+    <div class="eyebrow">از ته قلبمان</div>
+    <h2 class="section-title">نامه‌ای برای تو، مامان</h2>
+    <article class="letter">
+      <p>مامان فرزانه‌ی عزیزمون...</p>
+      <p>شاید هیچ‌وقت نتونسته باشیم اون‌طوری که باید ازت تشکر کنیم. شاید خیلی وقت‌ها نگفته باشیم که چقدر بودنت برامون باارزشه.</p>
+      <p>زندگی همیشه آسون نبوده، اما تو توی همه‌ی شرایط کنارمون موندی. بهمون عشق دادی، حمایتمون کردی و همیشه پشتمون بودی.</p>
+      <p>تو برای ما فقط مادر نبودی؛ همون تکیه‌گاهی بودی که می‌شد بهش اعتماد کرد، همون قلب مهربونی که حتی وسط سختی‌ها هم برای ما جا داشت.</p>
+      <p>می‌دونیم هیچ جمله‌ای نمی‌تونه اندازه‌ی زحمت‌ها و محبت‌هات باشه. فقط می‌خوایم بدونی که همه‌چیز رو می‌بینیم و هیچ‌کدوم از خوبی‌هات از یادمون نمی‌ره.</p>
+      <p class="sign">دوستت داریم، بیشتر از چیزی که کلمه‌ها بتونن بگن. ♡</p>
+    </article>
+  </div>
+</section>
+<section class="promise">
+  <div class="wrap">
+    <div class="eyebrow">چیزی که همیشه باید بدونی</div>
+    <h2>تو برای ما<br>هم مادر بودی، هم پدر،<br>هم تمامِ تکیه‌گاهِ دنیا</h2>
+    <p>تو با عشق و ایستادگیت بهمون نشون دادی خانواده یعنی کسی که کنارت می‌مونه، هواتو داره و حتی توی سخت‌ترین روزها دستت رو رها نمی‌کنه.</p>
+    <div class="heart">♥</div>
+  </div>
+</section>
+<section class="gallery">
+  <div class="wrap center">
+    <div class="eyebrow">قاب‌هایی از عزیزترین آدم زندگی‌مان</div>
+    <h2 class="section-title">دنیای ما با تو قشنگ‌تره</h2>
+    <div class="photos">
+      <figure class="photo" style="--r:-2deg"><img src="images/mom1.jpg" alt="عکس فرزانه"><figcaption>فرزانه‌ی دوست‌داشتنی ما</figcaption></figure>
+      <figure class="photo" style="--r:2deg"><img src="images/mom2.jpg" alt="فرزانه در کنار فرزندش"><figcaption>یکی از قشنگ‌ترین خاطره‌هامون</figcaption></figure>
+      <figure class="photo" style="--r:-1deg"><img src="images/mom3.jpg" alt="پرتره فرزانه"><figcaption>همیشه با افتخار، مادرِ ما</figcaption></figure>
+    </div>
+  </div>
+</section>
+<section class="last">
+  <div class="wrap">
+    <div class="eyebrow">و حرف آخر...</div>
+    <div class="name">فرزانه جان</div>
+    <h2>ممنون که مادر مایی</h2>
+    <p>اگه هزار بار دیگه هم به دنیا بیایم،<br>باز هم دلمون می‌خواد بچه‌های تو باشیم.</p>
+    <div class="closing">روزت مبارک، قشنگ‌ترین مامان دنیا ♡</div>
+    <p>با تمام عشق دنیا، از طرف پسر بزرگ شما</p>
+  </div>
+</section>
+<footer>این صفحه با عشق، برای فرزانه ساخته شده است ♡</footer>
+</main>
+<button class="music" id="music" aria-label="پخش یا توقف موسیقی">♫</button>
+<script>
+const intro=document.getElementById('intro'), enter=document.getElementById('enter');
+const song=document.getElementById('song'), music=document.getElementById('music');
+function syncMusic(){music.classList.toggle('playing',!song.paused);music.textContent=song.paused?'♫':'Ⅱ'}
+enter.addEventListener('click',async()=>{
+  intro.classList.add('hide');
+  music.classList.add('on');
+  try{await song.play()}catch(e){music.textContent='♫'}
+  syncMusic();
+});
+music.addEventListener('click',async()=>{
+  if(song.paused){try{await song.play()}catch(e){}}
+  else song.pause();
+  syncMusic();
+});
+song.addEventListener('play',syncMusic);song.addEventListener('pause',syncMusic);
+function petal(){
+ const p=document.createElement('span');p.className='petal';p.textContent=Math.random()>.5?'✿':'♡';
+ p.style.left=Math.random()*100+'vw';p.style.fontSize=(12+Math.random()*13)+'px';
+ p.style.animationDuration=(7+Math.random()*7)+'s';document.body.appendChild(p);
+ setTimeout(()=>p.remove(),15000);
+}
+setInterval(petal,850);
+</script>
+</body>
+</html>
